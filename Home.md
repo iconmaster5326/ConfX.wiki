@@ -40,27 +40,26 @@ true
 false
 
 !category email
-!name Email Settings
-!desc mr. email, e me a mail
-
-!option address
-!desc Your email address.
-!type email
-iconmaster5326@github.com
-
-!option blacklist
-!desc Blocked addresses.
-!type list(string) multiline
-a@b.c
-d@e.f
-
-!option signature
-!desc Appended to the end of every message.
-!type multiline
-# note how we preserve the leading whitespace here
-(   - Sincerely,
-      Dave)
-
+    !name Email Settings
+    !desc mr. email, e me a mail
+    
+    !option address
+    !desc Your email address.
+    !type email
+    iconmaster5326@github.com
+    
+    !option blacklist
+    !desc Blocked addresses.
+    !type list(string) multiline
+    a@b.c
+    d@e.f
+    
+    !option signature
+    !desc Appended to the end of every message.
+    !type multiline
+    # note how we preserve the leading whitespace here
+    (    - Sincerely,
+    Dave)
 !end
 
 !option lineEndings
