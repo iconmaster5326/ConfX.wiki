@@ -15,6 +15,36 @@ ConfX is a text format, with one entry per line. Whitespace is trimmed from each
 
 Values can span multiple lines by using `(` and `)`; whitespace between these are not trimmed. Special characters can be escaped with `\` as you would expect.
 
+## Creational commands
+
+* `!option` - create an option
+* `!category` - create a category, a position-independent section
+* `!group` - create a group, a position-dependent section
+* `!define` - create a new type
+
+## Decorator commands
+
+Decorator commands annotate a creational command (or the entire file, if before any creational commands).
+
+* `!id`
+* `!name`
+* `!desc`
+* `!type`
+* `!default`
+* `!enabledIf`
+* `!disabledIf`
+
+## Types
+
+* `string`
+* `int`
+* `float`
+* `bool`
+* `multiline`
+* `list`
+* `table`
+* `enum`
+
 # Example
 
 ```
