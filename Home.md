@@ -18,8 +18,8 @@ Values can span multiple lines by using `(` and `)`; whitespace between these ar
 ## Creational commands
 
 * `!option` - create an option
-* `!category` - create a category, a position-independent section
-* `!group` - create a group, a position-dependent section
+* `!category` ... `!end` - create a category, a position-independent section
+* `!group` ... `!end` - create a group, a position-dependent section
 * `!define` - create a new type
 
 ## Decorator commands
